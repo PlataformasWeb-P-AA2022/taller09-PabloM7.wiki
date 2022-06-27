@@ -18,8 +18,8 @@ Extensión PHP XML
 
 * Escriba el siguiente comando en la ventana del símbolo del sistema:  
 
-composer global requiere "laravel / installer"  
-composer create-project –prefer-dist laravel / laravel Project_name //este comando instalará Laravel y otras dependencias y también generará la clave ANSI.  
+* composer global requiere "laravel / installer"  
+* composer create-project –prefer-dist laravel / laravel Project_name //este comando instalará Laravel y otras dependencias y también generará la clave ANSI.  
 
 ## Documentación  
 
